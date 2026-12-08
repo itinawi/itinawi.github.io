@@ -252,6 +252,7 @@
     }
 
     .entry-desc a,
+    .entry-list a,
     .edu-link {
       color: var(--accent);
       text-decoration: underline;
@@ -260,13 +261,37 @@
     }
 
     .entry-desc a:hover,
+    .entry-list a:hover,
     .edu-link:hover {
       text-decoration-color: var(--accent);
     }
 
+    .entry-list {
+      list-style: none;
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .entry-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 0.92rem;
+      color: var(--body);
+      line-height: 1.65;
+    }
+
+    .entry-list li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
     .edu-link {
       display: inline-block;
-      margin-top: 12px;
+      margin-top: 14px;
       font-size: 0.86rem;
       font-weight: 500;
     }
@@ -450,16 +475,25 @@
           <div class="entry-role">M.Eng. Computer Science (AI) · B.S. Computer Science &amp; Economics</div>
         </div>
         <p class="entry-desc">
-          Double majored in Computer Science and Economics, then completed my M.Eng. in deep
-          learning for time series anomaly detection with my thesis,
-          <em><a href="https://dspace.mit.edu/entities/publication/d14121c7-df6a-4650-91a5-d6233c1352ff" target="_blank" rel="noopener">Machine Learning for Time Series Anomaly Detection</a></em>.
-          Studied everything from performance engineering and cryptocurrencies to NLP and financial
-          markets. As executive chair of Tau Beta Pi, I co-directed MIT xFair in 2019, a
-          student-run career fair, in addition to co-directing the
-          <a href="https://www.youtube.com/playlist?list=PLiAPblmZ94sJefI8mlbc0ngyN2c8jAZJo" target="_blank" rel="noopener">MIT Arab SciTech conference</a>.
-          Member of Eta Kappa Nu, winner of the 6.172 Leiserchess Performance Engineering
-          Competition, and graduate of the Gordon-MIT Engineering Leadership Program.
+          I double majored in Computer Science and Economics before completing my M.Eng. in deep
+          learning for time series anomaly detection. MIT is where I learned how to learn, built
+          and rebuilt my modus operandi, took career-defining courses across performance
+          engineering, NLP, cryptocurrencies, and financial markets, and met incredible and
+          inspiring people.
         </p>
+        <ul class="entry-list">
+          <li>
+            Wrote my M.Eng. thesis,
+            <em><a href="https://dspace.mit.edu/entities/publication/d14121c7-df6a-4650-91a5-d6233c1352ff" target="_blank" rel="noopener">Machine Learning for Time Series Anomaly Detection</a></em>
+          </li>
+          <li>Executive chair of Tau Beta Pi; co-directed MIT xFair in 2019, a student-run career fair</li>
+          <li>
+            Co-directed the
+            <a href="https://www.youtube.com/playlist?list=PLiAPblmZ94sJefI8mlbc0ngyN2c8jAZJo" target="_blank" rel="noopener">MIT Arab SciTech conference</a>
+          </li>
+          <li>Winner of the 6.172 Leiserchess Performance Engineering Competition</li>
+          <li>Member of Eta Kappa Nu and graduate of the Gordon-MIT Engineering Leadership Program</li>
+        </ul>
         <a href="https://www.facebook.com/watch/?v=1316768858366742" target="_blank" rel="noopener" class="edu-link">
           Watch MIT News feature <span class="ext-arrow" aria-hidden="true">↗</span>
         </a>
